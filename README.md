@@ -8,7 +8,7 @@
 성능, 비용, 운영 복잡도를 함께 따져 문제에 맞는 해결책을 고릅니다.  
 기술 도입 자체보다, 그 기술이 지금 문제에 왜 맞는지 설명할 수 있는 설계를 지향합니다.
 
-[포트폴리오](https://ashcircle.github.io) · [이력서](https://refresh.cv/ashcircle) · [블로그](https://eshcircle.tistory.com) · eshcirc1e@gmail.com
+[포트폴리오](https://ashcircle.github.io) · [이력서](https://ashcircle.github.io/resume/) · [블로그](https://eshcircle.tistory.com) · eshcirc1e@gmail.com
 
 ## 프로젝트
 
