@@ -49,7 +49,7 @@ AI 개발 도구의 사용 데이터를 OpenTelemetry로 수집해 조직·팀·
 ### [WowDevelopers Platform](https://ashcircle.github.io/projects/wowdevelopers/)
 
 교내 개발 학회 GDGoC Hongik의 회원 관리, 스터디 운영, 행사 신청을 통합 지원하는 학회 운영 플랫폼. 2024년 1월부터 운영 중인 서비스에 2026년 1월 합류  
-`2026.01 ~ 현재` · GDGoC Hongik 개발팀 · 백엔드 팀원 · develop 병합 PR 10건
+`2026.01 ~ 현재` · GDGoC Hongik 개발팀 · 백엔드 팀원 · develop 병합 PR 11건
 
 - 개발·운영 서버를 인스턴스 1대로 통합하고 Cloudflare Origin Rule로 도메인별 포트를 나눠 추가 비용을 사전에 차단
 - 디스코드 재연동 기능을 2주간 네 차례의 코드 리뷰를 반영해 병합하며 팀의 구조와 컨벤션을 익힘
